@@ -1,6 +1,6 @@
-# ScreenRec releases
+# Recap releases
 
-Public download host for [ScreenRec](https://github.com/ashavolian/screenrec) (source is private).
+Public download host for [Recap](https://github.com/ashavolian/recap) (source is private).
 Builds here are signed with a Developer ID and notarized by Apple.
 
 Grab the latest `.zip` from the [Releases page](../../releases/latest). The app
